@@ -455,7 +455,7 @@ python app.py
 
 | Role | Name | Responsibilities |
 |---|---|---|
-| Founder & UI Lead | Muhammad Muzamil | App design, Flutter frontend, project management |
+| Founder & UI Lead | Muhammad Muzamil | Profile link: https://github.com/muzamil112a | App design, Flutter frontend, project management |
 | Co-Founder & Flutter Expert | Taha Tanvir | Flutter development, API integration, backend connectivity |
 | Project Supervisor | Najaf Ali | Academic guidance & project oversight |
 
